@@ -19,7 +19,7 @@ export const HERO_CONTENT = {
 
 export const CONTACT = {
   address: "Sveavagen 45, Stockholm, Sweden",
-  phoneNo: "+46 70 123 45 67",
+  phoneNo: "+46 70 383 87 53",
   email: "merricklin726@gmail.com",
   socials: {
     linkedin: " https://www.linkedin.com/in/antonio-lee-08959837a/",
